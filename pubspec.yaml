@@ -1,0 +1,28 @@
+name: planetary_health_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.8.1 <4.0.0' # Ensures compatibility with your Dart 3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Packages causing the download issue:
+  flutter_local_notifications: ^17.1.0 # Slightly older, stable version
+  flutter_tts: ^4.0.2                # Stable version
+  speech_to_text: ^7.3.0             # Stable version
+  
+  # Other dependencies:
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
